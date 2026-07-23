@@ -1,0 +1,8 @@
+git init
+git config --global user.email "sagonbench@gmail.com"
+git config --global user.name "aazil1"
+git add week3.dart
+git commit -m "BMC Week 3 Discussion CheatCode"
+git branch -M main
+git remote add origin ------->https://github.com/aazil1/UnderstandingGIT.git <------change this
+git push -u origin main
